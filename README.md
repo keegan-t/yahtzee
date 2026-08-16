@@ -1,4 +1,4 @@
-# <img src="/public/icon.svg" width="40" align="center"> Yahtzee
+# <img src="/public/icon.svg" height="40" align="top" alt=""> Yahtzee
 
 A single-player Yahtzee game where you compete against an AI opponent. Choose the bots skill level and try to outscore it across all 13 categories.
 
